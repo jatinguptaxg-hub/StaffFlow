@@ -1,0 +1,2 @@
+ALTER TABLE "User" ADD COLUMN "accessRoleKey" TEXT NOT NULL DEFAULT '';
+ALTER TABLE "Organization" ADD COLUMN "roleSettings" TEXT NOT NULL DEFAULT '[]';
